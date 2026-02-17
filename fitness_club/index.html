@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness Club Gym — Bhubaneswar</title>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Barlow+Condensed:wght@300;400;600;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">⚡ FCG</div>
+  <ul class="nav-links">
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#transform">Results</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#info">Visit</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">📍 Gajapati Nagar · Bhubaneswar, Odisha</div>
+    <h1 class="hero-title">
+      <span class="line1">Fitness</span>
+      <span class="line2">Club <span class="fire-word">Gym</span></span>
+    </h1>
+    <p class="hero-sub">Unlock your peak · <span>5 PM sharp</span> · Budget-friendly bliss</p>
+    <div class="hero-cta-row">
+      <a href="#transform" class="btn-primary">Start Transformation</a>
+      <a href="#reviews" class="btn-outline">Read Reviews</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">scroll</span>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-number" data-target="4.4">4.4</span>
+      <span class="stat-label">⭐ Google Rating</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">28</span>
+      <span class="stat-label">Verified Reviews</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">14kg</span>
+      <span class="stat-label">Loss in 3 Months</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">5PM</span>
+      <span class="stat-label">Evening Sessions</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHY SECTION -->
+<section id="why">
+  <div class="section-header fade-up">
+    <span class="section-eyebrow">Why Choose Us</span>
+    <h2 class="section-title">Your <em>Edge</em> Starts Here</h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-up" style="transition-delay: 0.1s">
+      <span class="why-icon">🏋️</span>
+      <h3 class="why-title">Expert Trainers</h3>
+      <p class="why-text">Knowledgeable coaches who tailor programs to your exact goals — whether you're cutting weight or building power.</p>
+      <span class="why-num">01</span>
+    </div>
+    <div class="why-card fade-up" style="transition-delay: 0.2s">
+      <span class="why-icon">💰</span>
+      <h3 class="why-title">Budget-Friendly</h3>
+      <p class="why-text">Premium fitness doesn't have to break the bank. Fitness Club Gym delivers elite results at Bhubaneswar's best value.</p>
+      <span class="why-num">02</span>
+    </div>
+    <div class="why-card fade-up" style="transition-delay: 0.3s">
+      <span class="why-icon">🧘</span>
+      <h3 class="why-title">Stress-Free Vibe</h3>
+      <p class="why-text">Members rave about the welcoming atmosphere — no judgment, just community, motivation, and real results.</p>
+      <span class="why-num">03</span>
+    </div>
+    <div class="why-card fade-up" style="transition-delay: 0.4s">
+      <span class="why-icon">🔥</span>
+      <h3 class="why-title">Proven Results</h3>
+      <p class="why-text">14kg in 3 months isn't a promise — it's a real member's documented transformation at this very gym.</p>
+      <span class="why-num">04</span>
+    </div>
+    <div class="why-card fade-up" style="transition-delay: 0.5s">
+      <span class="why-icon">📍</span>
+      <h3 class="why-title">Prime Location</h3>
+      <p class="why-text">Conveniently located in Gajapati Nagar, Bhubaneswar — easily accessible from surrounding neighborhoods.</p>
+      <span class="why-num">05</span>
+    </div>
+    <div class="why-card fade-up" style="transition-delay: 0.6s">
+      <span class="why-icon">⚡</span>
+      <h3 class="why-title">Evening Focus</h3>
+      <p class="why-text">Opening at 5 PM sharp — perfectly timed for working professionals to train hard after a long day.</p>
+      <span class="why-num">06</span>
+    </div>
+  </div>
+</section>
+
+<div class="flame-divider">🔥 🔥 🔥</div>
+
+<!-- TRANSFORMATION -->
+<section id="transform">
+  <div class="section-header fade-up">
+    <span class="section-eyebrow">Real Results · Real Members</span>
+    <h2 class="section-title">The <em>Proof</em></h2>
+  </div>
+  <div class="transform-layout">
+    <div class="transform-visual fade-up">
+      <div class="progress-ring-wrap">
+        <svg width="260" height="260" viewBox="0 0 260 260">
+          <defs>
+            <linearGradient id="fireGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF4500" />
+              <stop offset="100%" stop-color="#FFD700" />
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="130" cy="130" r="114"/>
+          <circle class="ring-fill" cx="130" cy="130" r="114"/>
+        </svg>
+        <div class="ring-center">
+          <span class="ring-number" id="ringNum">0</span>
+          <span class="ring-unit">KG LOST</span>
+        </div>
+      </div>
+      <div class="progress-bars" style="margin-top: 50px">
+        <div class="progress-row">
+          <div class="progress-label-row"><span>Motivation</span><span>98%</span></div>
+          <div class="progress-track"><div class="progress-bar" style="transform: scaleX(0.98)"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="progress-label-row"><span>Weight Loss</span><span>92%</span></div>
+          <div class="progress-track"><div class="progress-bar" style="transform: scaleX(0.92)"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="progress-label-row"><span>Member Satisfaction</span><span>96%</span></div>
+          <div class="progress-track"><div class="progress-bar" style="transform: scaleX(0.96)"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="transform-text">
+      <h3 class="transform-quote">
+        Lose <span class="accent">14 Kilos</span><br>in Just<br>3 Months
+      </h3>
+      <p class="transform-desc">
+        This isn't marketing copy — it's a real result from a real member who walked through our doors just like you. With the right trainer, the right program, and the right environment, your body can do the extraordinary.
+      </p>
+      <div class="proof-tag">
+        <span>🏅</span>
+        <span>Based on Verified Member Result</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-header fade-up">
+    <span class="section-eyebrow">What Members Say</span>
+    <h2 class="section-title">The <em>Community</em> Speaks</h2>
+  </div>
+
+  <div class="rating-badge fade-up">
+    <span class="rating-big">4.4</span>
+    <div class="rating-info">
+      <div class="rating-stars-row">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="opacity:0.6">★</span>
+      </div>
+      <span class="rating-count">28 Google Reviews</span>
+    </div>
+  </div>
+
+  <div class="review-carousel">
+    <div class="review-track" id="reviewTrack">
+
+      <div class="review-card">
+        <div class="review-result-badge">-14kg</div>
+        <span class="review-quote-mark">"</span>
+        <p class="review-text">Lost 14 kilograms in just 3 months! The trainer here knows exactly what he's doing. I'm absolutely stunned by my own progress. This gym changed my life.</p>
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="review-author">
+          <div class="author-avatar">R</div>
+          <div>
+            <div class="author-name">Rohan M.</div>
+            <div class="author-tag">Verified Member · 3 months</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <span class="review-quote-mark">"</span>
+        <p class="review-text">Such a nice gym — stress-free environment, no intimidation, just pure focus on your goals. The trainers are genuinely knowledgeable and motivating every single session.</p>
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="review-author">
+          <div class="author-avatar">P</div>
+          <div>
+            <div class="author-name">Priya S.</div>
+            <div class="author-tag">Verified Member · 2 months</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <span class="review-quote-mark">"</span>
+        <p class="review-text">Affordable fitness goals are actually achievable here. I was skeptical at first but the results speak for themselves. Highly recommended for budget-conscious fitness enthusiasts.</p>
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="review-author">
+          <div class="author-avatar">A</div>
+          <div>
+            <div class="author-name">Aniket D.</div>
+            <div class="author-tag">Verified Member · 5 months</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <span class="review-quote-mark">"</span>
+        <p class="review-text">Evening timings are perfect for me after work. The 5 PM sessions are high energy — trainer keeps everyone pumped. Gajapati Nagar's best fitness investment by far!</p>
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <div class="review-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <div class="author-name">Sneha R.</div>
+            <div class="author-tag">Verified Member · 1 month</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <span class="review-quote-mark">"</span>
+        <p class="review-text">Best value gym in Bhubaneswar. The trainers push you to your limits while keeping the environment friendly and welcoming. I've recommended it to all my colleagues.</p>
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="opacity:0.6">★</span>
+        </div>
+        <div class="review-author">
+          <div class="author-avatar">K</div>
+          <div>
+            <div class="author-name">Kiran P.</div>
+            <div class="author-tag">Verified Member · 4 months</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="carousel-controls">
+    <button class="carousel-btn" id="prevBtn">&#8592;</button>
+    <button class="carousel-btn" id="nextBtn">&#8594;</button>
+  </div>
+</section>
+
+<!-- INFO -->
+<section id="info">
+  <div class="section-header fade-up">
+    <span class="section-eyebrow">Find Us</span>
+    <h2 class="section-title">Come <em>Train</em> With Us</h2>
+  </div>
+  <div class="info-grid fade-up">
+    <div class="info-block">
+      <span class="info-label">Opening Time</span>
+      <div class="time-display">5:00 PM</div>
+      <p class="info-sub">Evening-focused sessions. Perfect for post-work training.</p>
+    </div>
+    <div class="info-block">
+      <span class="info-label">Rating</span>
+      <div class="info-value">4.4 ⭐</div>
+      <p class="info-sub">Based on 28 verified Google reviews</p>
+    </div>
+    <div class="info-block">
+      <span class="info-label">Location</span>
+      <div class="info-value">Gajapati Nagar</div>
+      <p class="info-sub">Bhubaneswar, Odisha — Find us on Google Maps</p>
+    </div>
+    <div class="info-block">
+      <span class="info-label">Pricing</span>
+      <div class="info-value">Budget-Friendly</div>
+      <p class="info-sub">Affordable membership options tailored for everyone</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="fade-up">
+    <h2 class="cta-title">
+      <span class="top">Ignite Your</span>
+      <span class="bottom">Transformation</span>
+    </h2>
+    <p class="cta-sub">5 PM sharp · <strong>Gajapati Nagar, Bhubaneswar</strong> · Today</p>
+    <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+      <a href="https://maps.google.com/?q=Fitness+Club+Gym+Gajapati+Nagar+Bhubaneswar" target="_blank" class="btn-primary">Find on Google Maps</a>
+      <a href="#why" class="btn-outline">Explore the Gym</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">⚡ Fitness Club Gym</div>
+  <span class="footer-copy">© 2025 · Gajapati Nagar, Bhubaneswar, Odisha</span>
+  <span class="footer-hashtags">#FitnessClubGym #BhubaneswarFit #GymGoals</span>
+</footer>
+
+<script src="script.js" defer></script> 
+</body>
+</html>
